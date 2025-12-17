@@ -24,20 +24,20 @@ Route::middleware('auth:sanctum')->group(function () {
     // 1. Routes SISWA
     Route::post('/siswa/create', [SiswaController::class, 'store']);
     Route::get('/siswa/read', [SiswaController::class, 'index']);
-    Route::post('/siswa/update', [SiswaController::class, 'update']);
-    Route::post('/siswa/delete', [SiswaController::class, 'destroy']);
+    Route::put('/siswa/update', [SiswaController::class, 'update']);
+    Route::delete('/siswa/delete', [SiswaController::class, 'destroy']);
 
     // 2. Routes GURU
     Route::post('/guru/create', [GuruController::class, 'store']);
     Route::get('/guru/read', [GuruController::class, 'index']);
-    Route::post('/guru/update', [GuruController::class, 'update']);
-    Route::post('/guru/delete', [GuruController::class, 'destroy']);
+    Route::put('/guru/update', [GuruController::class, 'update']);
+    Route::delete('/guru/delete', [GuruController::class, 'destroy']);
 
     // 3. Routes KELAS
     Route::post('/kelas/create', [KelasController::class, 'store']);
     Route::get('/kelas/read', [KelasController::class, 'index']);
-    Route::post('/kelas/update', [KelasController::class, 'update']);
-    Route::post('/kelas/delete', [KelasController::class, 'destroy']);
+    Route::put('/kelas/update', [KelasController::class, 'update']);
+    Route::delete('/kelas/delete', [KelasController::class, 'destroy']);
 
     // Logout
     Route::post('/logout', [AuthController::class, 'logout']);
